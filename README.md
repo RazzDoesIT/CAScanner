@@ -21,4 +21,4 @@ A simple interactive Python tool for inspecting SSL/TLS certificate chains.
 
 ### Usage
 ```bash
-python3 ca_scanner.py
+python3 CAScanner.py
